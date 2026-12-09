@@ -23,7 +23,7 @@ Code has been modified to run forward models and retrievals using a user-defined
 
 **Additional branches**
 1. ```rfast_surface_nested```: the nested sampling version of the agnostic retrievals used in [Ulses et. al. 2026]
-2. ```wave_requirements```: version of rfast used in [Krissansen-Totton et. al. 2026] (https://journals.sagepub.com/doi/pdf/10.1177/15311074261477497)
+2. ```wave_requirements```: version of rfast used in [Krissansen-Totton et. al. 2026](https://journals.sagepub.com/doi/pdf/10.1177/15311074261477497)
 
 This code relies on a co-located opacities file called ```hires_opacities```. This and installation instructions can be found in the main [rfast](https://github.com/hablabx/rfast) github. <br/>
 
