@@ -28,6 +28,6 @@ Code has been modified to run forward models and retrievals using a user-defined
 This code relies on a co-located opacities file called ```hires_opacities```. This and installation instructions can be found in the main [rfast](https://github.com/hablabx/rfast) github. <br/>
 
 **Publications that use this code** <br/>
-https://doi.org/10.3847/1538-4357/adec69
-https://journals.sagepub.com/doi/pdf/10.1177/15311074261477497
+1. https://doi.org/10.3847/1538-4357/adec69
+2. https://journals.sagepub.com/doi/pdf/10.1177/15311074261477497
 
